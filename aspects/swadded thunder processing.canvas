@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"aa5b763960f88b23","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":"[[thunderskin's paean]]"},
+		{"id":"2493355beea8a736","x":-275,"y":-30,"width":120,"height":60,"type":"text","text":"[[Drums & Dances]]"},
+		{"id":"8e96daf36910bb0a","x":155,"y":-30,"width":95,"height":60,"type":"text","text":"health"},
+		{"id":"0ede429fa80dd56a","x":-125,"y":140,"width":250,"height":60,"type":"text","text":"[[Swaddled Thunder]]"},
+		{"id":"a771e894a1537dee","x":260,"y":-30,"width":65,"height":60,"type":"text","text":"?"},
+		{"id":"21a536980609da73","type":"text","text":"?","x":340,"y":-30,"width":65,"height":60},
+		{"id":"4698b9d18765bf47","x":115,"y":-240,"width":250,"height":60,"type":"text","text":"[[Cheerful Ditty]] + ?"},
+		{"id":"fa19a083d2cb76d3","type":"text","text":"[[Drums & Dances]]","x":-405,"y":-240,"width":120,"height":60},
+		{"id":"28627be1a2d5e8b1","type":"text","text":"health","x":-275,"y":-240,"width":95,"height":60},
+		{"id":"68081f289fa6dfab","x":-155,"y":-240,"width":250,"height":60,"type":"text","text":"[[solace]] + ?"}
+	],
+	"edges":[
+		{"id":"a7f689073c4f6a0d","fromNode":"2493355beea8a736","fromSide":"bottom","toNode":"0ede429fa80dd56a","toSide":"top","label":"5"},
+		{"id":"4fe5fdd5b5b73e9b","fromNode":"aa5b763960f88b23","fromSide":"bottom","toNode":"0ede429fa80dd56a","toSide":"top","label":"4"},
+		{"id":"80e78d5bcc83de70","fromNode":"8e96daf36910bb0a","fromSide":"bottom","toNode":"0ede429fa80dd56a","toSide":"top","label":"1"},
+		{"id":"84f6bd5470ed450f","fromNode":"68081f289fa6dfab","fromSide":"bottom","toNode":"aa5b763960f88b23","toSide":"top","label":"2"},
+		{"id":"c1f6b825581dfff3","fromNode":"4698b9d18765bf47","fromSide":"bottom","toNode":"aa5b763960f88b23","toSide":"top","label":"2"},
+		{"id":"bd0b6941d8e254d6","fromNode":"fa19a083d2cb76d3","fromSide":"bottom","toNode":"aa5b763960f88b23","toSide":"top","label":"5"},
+		{"id":"d9618a88b3719380","fromNode":"28627be1a2d5e8b1","fromSide":"bottom","toNode":"aa5b763960f88b23","toSide":"top","label":"1"}
+	]
+}
